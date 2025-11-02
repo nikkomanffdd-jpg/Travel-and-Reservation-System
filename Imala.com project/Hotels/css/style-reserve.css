@@ -1,0 +1,198 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+li {
+    list-style-type: none;
+}
+
+.booking-detail, .price-summary {
+    margin-left: 60px;
+    padding: 20px;
+    width: 100%;
+    margin-bottom: 20px;
+    border: gray solid 1px;
+    border-radius: 4px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.booking-detail, .price-summary h3 {
+    padding-bottom: 10px;
+}
+
+.hotel-name h1 {
+    text-align: center;
+}
+
+.price-information h4 {
+    padding-bottom: 6px;
+    font-size: 16px;
+}
+
+.price-and-total {
+    display: flex;
+    justify-content: space-between;
+    background-color: beige;
+    padding: 20px 0;
+    border-radius: 5px;
+}
+
+.all-container {
+    display: flex;
+    justify-content: space-between;
+    margin-right: 100px;
+}
+
+.you-are-signed {
+    border: gray solid 1px;
+    border-radius: 4px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    margin: 15px 0;
+    padding: 10px;
+}
+
+.you-are-signed .profile-and-email {
+    display: flex;
+}
+
+.check-container {
+    display: flex;
+    justify-content: space-between;
+}
+
+.check-container .check-in {
+    border-right: gray solid 0.7px;
+    padding-right: 25px;
+}
+
+.tolal-length-stay {
+    margin: 10px 0;
+    padding: 10px 0;
+    border-bottom: gray solid 1px;
+}
+
+.tolal-length-stay p {
+    font-weight: bold;
+}
+
+.selection-change- a {
+    color: blue;
+    text-decoration: none;
+}
+
+.change-link-in-your-selection {
+    padding: 10px 0;
+}
+
+.change-link-in-your-selection:hover {
+    border-radius: 6px;
+    background-color: beige;
+}
+
+.detail-info {
+    border: gray solid 1px;
+    border-radius: 4px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+}
+
+.detail-info h2 {
+    padding-bottom: 20px;
+}
+
+.detail-info input[type="text"], [type="tel"], [type="email"],[type="date"], select {
+    padding: 8px 0;
+    width: 100%;
+    border-radius: 5px;
+    margin: 10px 0;
+}
+
+table .name td {
+    padding-right: 10px;
+    justify-content: space-between;
+}
+
+form {
+    padding-bottom: 20px;
+}
+
+.optional-info {
+    margin-top: 20px;
+    padding: 10px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.optional-info span {
+    font-weight: lighter;
+    opacity: 0.7;
+}
+
+.optional-info h4 {
+    padding: 10px 0 5px;
+}
+
+.good-to-know {
+    margin: 20px 0;
+    padding: 10px;
+    border: gray solid 1px;
+    border-radius: 4px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.good-to-know h4 {
+    padding-bottom: 10px;
+    font-size: 20px;
+}
+
+.good-to-know li {
+    line-height: 1.5;
+}
+
+.next-step-to-final button {
+    float: right;
+    color: white;
+    font-size: 18px;
+    border-radius: 10px;
+    background-color: #1e3a5f;
+    padding: 15px;
+}
+
+@media (max-width: 600px) {
+    .booking-detail, .price-summary {
+        margin-left: 0;
+        margin-right: 0;
+        padding: 10px;
+    }
+
+    .all-container {
+        flex-direction: column;
+        margin-right: 0;
+    }
+
+    .you-are-signed, .detail-info, .optional-info, .good-to-know {
+        margin: 10px 0;
+    }
+
+    .price-and-total {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .next-step-to-final button {
+        width: 100%;
+        float: none;
+        margin-top: 10px;
+    }
+
+    .check-container {
+        flex-direction: column;
+    }
+
+    .check-container .check-in {
+        border-right: none;
+        padding-right: 0;
+        margin-bottom: 10px;
+    }
+}

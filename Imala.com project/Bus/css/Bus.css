@@ -1,0 +1,346 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+.header {
+  background: #1e3a5f;
+  color: #fff;
+  padding: 25px 60px;
+  position: fixed;
+  width: 95%;
+}
+
+.header .container {
+  display: flex;
+  flex-direction: column;
+  padding: 0 20px;
+}
+
+.header-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.header-search {
+  flex-grow: 1;
+  margin: 0 20px;
+  position: relative;
+}
+
+.header-search input {
+  width: 60%;
+  padding: 5px 40px 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.header-search .fa-search {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #ccc;
+}
+.header-top .logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.header-options {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.header-options .language {
+  display: flex;
+  align-items: center;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #fff;
+  gap: 5px;
+  cursor: pointer;
+}
+
+.header-options a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.header-options a:hover {
+  color: #ffd700;
+}
+
+.menu-toggle {
+  display: none;
+  font-size: 1.5rem;
+  color: #fff;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.nav-bar {
+  display: flex;
+  gap: 20px;
+  font-size: 1rem;
+  font-weight: 600;
+  margin-top: 10px;
+}
+
+.nav-bar a {
+  color: #fff;
+  text-decoration: none;
+  position: relative;
+  transition: color 0.3s;
+  margin: 0 10px;
+}
+
+.header-options a .fas {
+  margin-right: 5px;
+}
+.nav-bar a:hover {
+  color: #ffd700;
+}
+
+.nav-bar a::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 2px;
+  background: #ffd700;
+  left: 0;
+  bottom: -5px;
+  transition: width 0.3s;
+}
+
+.nav-bar a:hover::after {
+  width: 100%;
+}
+.hero-section {
+  position: relative;
+  width: 100%;
+  height: 50vh;
+  overflow: hidden;
+}
+
+.hero-image {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url("https://i.pinimg.com/736x/82/a2/34/82a2345919ac0ea720e623c33b8ff3d2.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+}
+
+.busHomePage {
+  font-family: sans-serif;
+  display: flex;
+  justify-content: right; /* Center the content */
+  align-items: center; /* Center the content vertically */
+  min-height: 80vh; /* Ensure full viewport height */
+  background: url("busGallery/bushomepage.jpg") no-repeat center center/cover;
+  color: white;
+}
+form {
+  width: 500px;
+}
+.location {
+  display: flex;
+  flex-direction: row;
+}
+.search-container {
+  margin: 30px 10%;
+  margin-top: 120px;
+  background-color: #1e3a5f;
+  padding: 20px;
+  border-radius: 30px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  background: transparent;
+  backdrop-filter: blur(15px);
+}
+.search-container h2 {
+  display: inline;
+  color: black;
+  font-size: 20px;
+}
+.journey-date {
+  margin-bottom: 15px;
+}
+.passengers {
+  font-weight: 400;
+  align-items: center;
+}
+label {
+  display: block;
+  margin-bottom: 5px;
+}
+select,
+input[type="date"] {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+.origin-and-destination {
+  position: relative; /* For positioning the arrow */
+  display: inline-block; /* To make it behave like an inline element */
+  width: 100%; /* Take full width of parent */
+  border-radius: 40%;
+  margin: 14px 0;
+}
+legend {
+  border-radius: 30%;
+}
+.origin-and-destination::after {
+  content: "\276F"; /* Downwards arrow character */
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none; /* Prevent the arrow from being clickable */
+}
+.date-picker-wrapper {
+  position: relative;
+}
+.calendar-icon {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+
+/* Passenger count styles */
+.passengers {
+  display: flex;
+  align-items: center;
+  color: white;
+}
+.passenger-count {
+  display: flex;
+  align-items: center;
+  margin-left: 10px; /* Space between label and counter */
+}
+.passenger-count button {
+  background-color: transparent;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  padding: 4px 8px;
+  cursor: pointer;
+}
+.passenger-count span {
+  margin: 5px 5px;
+  padding: 4px;
+  font-weight: bold;
+  color: white;
+}
+.btn-search {
+  background-color: #1e3a5f;
+  color: white;
+  font-weight: 800;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  width: 60%;
+  align-items: center;
+}
+
+@media (max-width: 768px) {
+  .header {
+    padding: 15px 30px; /* Reduce padding */
+    width: auto; /* Full width on smaller screens */
+    position: relative; /* Don't fix the header on very small screens if it causes issues */
+  }
+
+  .header .container {
+    flex-direction: column; /* Stack header elements vertically */
+  }
+
+  .header-top {
+    flex-direction: column; /* Stack logo, search, and options */
+    align-items: flex-start; /* Align to the left */
+  }
+
+  .header-search {
+    width: 100%; /* Full width search bar */
+    margin: 10px 0;
+  }
+
+  .header-search input {
+    width: 100%;
+  }
+
+  .header-options {
+    flex-direction: column; /* Stack options vertically */
+    align-items: flex-start; /* Align to the left */
+    margin-top: 10px;
+  }
+  .header-options a {
+    margin: 5px 0;
+  }
+
+  .nav-bar {
+    flex-direction: column; /* Stack navigation links */
+    text-align: center; /* Center the links */
+    margin-top: 10px; /* Add some top margin */
+  }
+  .nav-bar a {
+    margin: 5px 0;
+  }
+
+  .menu-toggle {
+    display: block; /* Show the menu toggle button */
+    margin-bottom: 10px;
+  }
+
+  .nav-bar.active {
+    /* Style for the active navigation menu (when toggled) */
+    display: flex;
+  }
+
+  .nav-bar {
+    display: none; /* Hide the navigation by default on smaller screens */
+  }
+
+  .busHomePage {
+    justify-content: center; /* Center content on smaller screens */
+    align-items: flex-start; /* Align to the top */
+    padding: 20px; /* Add padding */
+  }
+  .search-container {
+    margin: 20px; /* Add margin */
+    max-width: 90%; /* Occupy most of the screen */
+    padding: 15px;
+  }
+  form {
+    width: 100%; /* Make form full width */
+  }
+  .btn-search {
+    width: 100%; /* Full width button */
+  }
+}
+/* Even smaller screens (e.g., phones) - Optional */
+@media (max-width: 480px) {
+  .header {
+    padding: 10px 20px; /* Reduce padding further */
+  }
+  .search-container {
+    padding: 10px; /* Reduce padding further */
+  }
+  .busHomePage {
+    padding: 10px; /* Reduce padding further */
+  }
+}

@@ -1,0 +1,136 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+body {
+  width: 100%;
+}
+.header {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  max-width: 100%;
+  overflow-x: hidden;
+  background: #1e3a5f;
+  color: #fff;
+  padding: 10px 60px;
+}
+.header .container {
+  display: flex;
+  flex-direction: column;
+  padding: 0 20px;
+  flex-wrap: wrap;
+}
+
+.header-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.header-search {
+  flex-grow: 1;
+  margin: 0 10px;
+  position: relative;
+}
+
+.header-search input {
+  width: 60%;
+  padding: 5px 40px 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.header-search .fa-search {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #ccc;
+}
+.header-top .logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.header-options {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.header-options .language {
+  display: flex;
+  align-items: center;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #fff;
+  gap: 5px;
+  cursor: pointer;
+}
+
+.header-options a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.header-options a:hover {
+  color: #ffd700;
+}
+
+.menu-toggle {
+  display: block;
+  font-size: 1.8rem;
+  color: #fff;
+  background: none;
+  border: none;
+  cursor: pointer;
+  position: absolute;
+  left: 20px;
+  top: 25px;
+  z-index: 1000;
+}
+
+.nav-bar {
+  display: none;
+  flex-direction: column;
+  background: #1e3a5f;
+  width: 100%;
+  text-align: left;
+  padding: 10px 0;
+  position: absolute;
+  top: 70px;
+  left: 0;
+  z-index: 999;
+}
+
+.nav-bar a {
+  color: white;
+  display: block;
+  text-decoration: none;
+  padding: 12px 20px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+.nav-bar a:hover{
+  text-decoration: none;
+  color: #ffd700;
+}
+.nav-bar.active {
+  display: flex;
+}
+/* responsiveness for header */
+@media (min-width: 768px) {
+  .menu-toggle {
+    display: none;
+    text-align: center;
+  }
+  .nav-bar {
+    display: flex;
+    position: static;
+    flex-direction: row;
+    gap: 15px;
+  }
+  .nav-bar a {
+    border: none;
+  }
+}

@@ -1,0 +1,143 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+footer {
+  padding: 2em;
+  font-family: "Times New Roman", Times, serif;
+}
+
+.footer-logo-container p {
+  text-transform: capitalize;
+  font-variant: small-caps;
+  color: blue;
+  margin: 70px auto;
+}
+
+.footer-logo-container p a {
+  font-size: 4em;
+  color: blue;
+}
+
+.footer-logo-container p:hover {
+  color: black;
+  text-shadow: 2px 2px 8px #ff0000;
+}
+
+.footer-wrapper {
+  display: flex;
+  justify-content: space-between;
+  line-height: 1.5em;
+  padding-right: 4%;
+  padding-bottom: 1em;
+}
+
+.footer-wrapper ul {
+  list-style-type: none;
+}
+
+.footer-wrapper ul li a {
+  text-decoration: none;
+  color: black;
+}
+
+.footer-wrapper ul li a:hover {
+  text-decoration: underline;
+}
+
+.Contacts {
+  line-height: 25px;
+}
+
+.socials-lists {
+  display: flex;
+}
+
+.socials-lists .fa-facebook,
+.socials-lists .fa-telegram,
+.socials-lists .fa-instagram,
+.socials-lists .fa-youtube {
+  font-size: 1.4em;
+  margin-left: 15px;
+}
+
+.socials-lists .fa-facebook {
+  color: blue;
+}
+
+.socials-lists .fa-telegram {
+  color: aqua;
+}
+
+.socials-lists .fa-instagram {
+  color: brown;
+}
+
+.socials-lists .fa-youtube {
+  color: #ff0000;
+}
+
+.socials-lists:hover .fa-facebook,
+.socials-lists:hover .fa-telegram,
+.socials-lists:hover .fa-instagram,
+.socials-lists:hover .fa-youtube {
+  font-size: 1.8em;
+}
+
+.footer_bottom p {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 1em;
+}
+
+.SIGN a {
+  text-decoration: none;
+  font-size: 18px;
+  color: blue;
+  font-weight: 400;
+  border-radius: 8px;
+}
+
+.SIGN a:hover {
+  text-decoration: underline;
+}
+
+.SIGN button {
+  font-size: 18px;
+  font-weight: bold;
+  background-color: orange;
+  padding: 2px 8px;
+  border-radius: 3px;
+  opacity: 0.8;
+  text-transform: capitalize;
+}
+
+.SIGN button:hover {
+  opacity: 1;
+}
+
+@media (max-width: 600px) {
+  .footer-wrapper {
+    flex-direction: column;
+    align-items: center;
+    padding-right: 0;
+  }
+
+  .footer-logo-container p {
+    margin: 20px auto;
+  }
+
+  .footer-wrapper ul {
+    margin-bottom: 20px;
+  }
+
+  .SIGN {
+    text-align: center;
+  }
+
+  .SIGN button {
+    width: 100%;
+    padding: 10px;
+  }
+}

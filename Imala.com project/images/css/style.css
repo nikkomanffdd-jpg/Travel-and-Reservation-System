@@ -1,0 +1,79 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+/* staring cascading of imala.com footer */
+footer {
+  background-color: #fafafa;
+  padding: 2em;
+}
+/* styling logo of imala.com footer */
+.footer-logo-container p {
+  font-size: 3em;
+  text-transform: capitalize;
+  font-variant: small-caps;
+  color: aqua;
+  margin: 70px auto;
+  &:hover {
+    color: black;
+    text-shadow: 2px 2px 8px #ff0000;
+  }
+}
+/* styling container of all elements of footer */
+.footer-wrapper {
+  display: flex;
+  justify-content: space-between;
+  line-height: 1.5em;
+  padding-right: 4%;
+  padding-bottom: 1em;
+}
+.footer-wrapper ul {
+  list-style-type: none;
+}
+.footer-wrapper ul li a {
+  text-decoration: none;
+  color: black;
+  &:hover {
+    text-decoration: underline;
+  }
+}
+.Contacts {
+  line-height: 25px;
+}
+.socials-lists {
+  display: flex;
+  justify-content: space-between;
+}
+.socials-lists .fa-facebook {
+  font-size: 1.4em;
+  &:hover {
+    color: blue;
+    font-size: 1.8em;
+  }
+}
+.fa-telegram {
+  font-size: 1.4em;
+  &:hover {
+    color: aqua;
+    font-size: 1.8em;
+  }
+}
+.fa-instagram {
+  font-size: 1.4em;
+  &:hover {
+    color: brown;
+    font-size: 1.8em;
+  }
+}
+.fa-youtube {
+  font-size: 1.4em;
+  &:hover {
+    color: #ff0000;
+    font-size: 1.8em;
+  }
+}
+.footer_bottom p {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 1em;
+}
